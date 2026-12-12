@@ -16,7 +16,7 @@
 
 ### 1. 从 GitHub 添加插件市场并安装
 ```bash
-codex plugin marketplace add YANGHUIJIE9/jovii-ai-core
+codex plugin marketplace add YANGHUIJIE9/codex-gemini-collab
 codex plugin add jovii-ai-core@jovii-local
 ```
 
