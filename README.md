@@ -1,6 +1,6 @@
-# Jovii AI Core — Codex 插件市场（v4.1.3）
+# Codex Gemini Collab（Codex + Gemini 双模型协同插件 · v4.1.3）
 
-**极简 3 文件 · 零第三方依赖 · 跨平台（macOS / Windows）ChatGPT Codex + Gemini 双模型协同 MCP 插件。**
+**让 Codex 一键协同调用 Gemini 的极简 MCP 插件 —— 仅 3 个 Python 文件 · 零第三方依赖 · 跨平台（macOS / Windows）· 内置 \$8/\$3.20 防超支硬上限。**
 
 ## 核心特点
 - **超轻量 0 依赖**：仅 3 个 Python 文件（`jovii.py` 热路径 + 按需懒加载 `extras.py` 与 `ui.py`）+ 1 个精简 Skill（`SKILL.md`），全包仅 **44 KB**，Python 3.9+ 开箱即用。
@@ -36,8 +36,8 @@ codex plugin add jovii-ai-core@jovii-local
 
 ### 3. 在 Codex / Work 模式里使用
 新开一个 Codex / Work 对话，发送：
-- 查状态与额度：`调用 core_status 检查 Jovii AI Core 状态`
-- 双模型协同：`用 Jovii 调 Gemini 帮我评审/起草……`
+- 查状态与额度：`调用 core_status 检查 Codex Gemini Collab 状态`
+- 双模型协同：`用 Codex Gemini Collab 调 Gemini 帮我交叉评审/起草……`
 
 ---
 

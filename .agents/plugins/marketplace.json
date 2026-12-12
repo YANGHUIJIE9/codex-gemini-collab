@@ -1,7 +1,7 @@
 {
   "name": "jovii-local",
   "interface": {
-    "displayName": "Jovii AI Core Marketplace"
+    "displayName": "Codex Gemini Collab Marketplace"
   },
   "plugins": [
     {
