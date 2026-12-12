@@ -1,0 +1,33 @@
+{
+  "name": "jovii-ai-core",
+  "version": "4.1.3",
+  "description": "Ultra-slim 3-file zero-dependency cross-platform MCP plugin for ChatGPT + Gemini collaboration with $8 hard cap & SafeVaultFS.",
+  "author": {
+    "name": "Jovii"
+  },
+  "license": "MIT",
+  "keywords": [
+    "jovii",
+    "gemini",
+    "mcp",
+    "vet-ivd",
+    "budget-guard",
+    "obsidian"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Jovii AI Core",
+    "shortDescription": "ChatGPT + Gemini 双模型极简协同核心（$8 赠额硬顶 · 零依赖）",
+    "longDescription": "专为国际兽医 IVD 市场工作打造的极简 3 文件零依赖跨平台 MCP 插件：支持 Google AI Pro $10 赠额优先与 $8/$3.20 本地不可绕过硬上限、赠额/免费严格分槽、API Grounding 永久硬关、L0-L4 智能分流与输出 Token 封顶、SafeVaultFS 与受控进化。",
+    "developerName": "Jovii",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "defaultPrompt": [
+      "调用 core_status 检查 Jovii AI Core 状态与本月额度",
+      "用 Jovii 调 Gemini 帮我评审这段犬果糖胺（FRU）公开临床资料",
+      "用 Jovii 协同起草一份兽医 IVD 学术推广大纲"
+    ],
+    "brandColor": "#0f172a"
+  }
+}

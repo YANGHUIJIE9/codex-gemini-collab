@@ -1,0 +1,20 @@
+{
+  "name": "jovii-local",
+  "interface": {
+    "displayName": "Jovii AI Core Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "jovii-ai-core",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jovii-ai-core"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
