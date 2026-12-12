@@ -7,7 +7,7 @@ Lazy-loads `extras.py` (Vault/Evolution/Migration) and `ui.py` (Settings UI) ONL
 """
 import argparse, copy, ctypes, datetime, getpass, hashlib, json, math, os, pathlib, platform, re, shutil, socket, sqlite3, ssl, subprocess, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request, uuid
 
-__version__ = "4.1.3"
+__version__ = "4.1.4"
 APP_NAME = "JoviiAICore"
 KEYCHAIN_SERVICE = "jovii-ai-core"
 GEMINI_HOST, GEMINI_PORT = "generativelanguage.googleapis.com", 443
@@ -44,8 +44,8 @@ SECRET_RES = [
 ]
 
 DEFAULT_CONFIG = {
-    "config_schema_version": "4.1.3",
-    "policy_version": "2026-12-12.9",
+    "config_schema_version": "4.1.4",
+    "policy_version": "2026-12-12.10",
     "billing": {
         "mode": "prepay_grant", "monthly_cap_usd": 8.0, "device_mode": "single",
         "device_share_pct": 100, "stage_b_per_call_confirm_required": True, "allow_grounding": False,
@@ -56,7 +56,7 @@ DEFAULT_CONFIG = {
     },
     "api": {
         "routing_preset": "balanced",
-        "models": {"fast": "gemini-2.5-flash-lite", "smart": "gemini-2.5-flash", "deep": "gemini-2.5-pro"},
+        "models": {"fast": "gemini-2.5-flash-lite", "smart": "gemini-3-flash", "deep": "gemini-3-pro"},
         "allowed_models": list(PRICING.keys()),
         "model_pricing_usd_per_1m": copy.deepcopy(PRICING),
         "timeout_sec": 45, "max_output_tokens": 4096, "min_answer_tokens": 1024,

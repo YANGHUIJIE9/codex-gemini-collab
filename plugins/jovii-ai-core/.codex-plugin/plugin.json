@@ -1,6 +1,6 @@
 {
   "name": "jovii-ai-core",
-  "version": "4.1.3",
+  "version": "4.1.4",
   "description": "Ultra-slim 3-file zero-dependency cross-platform MCP plugin for ChatGPT + Gemini collaboration with $8 hard cap & SafeVaultFS.",
   "author": {
     "name": "Jovii"

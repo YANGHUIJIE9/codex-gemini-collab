@@ -1,4 +1,4 @@
-# Codex Gemini Collab（Codex + Gemini 双模型协同插件 · v4.1.3）
+# Codex Gemini Collab（Codex + Gemini 双模型协同插件 · v4.1.4）
 
 **让 Codex 一键协同调用 Gemini 的极简 MCP 插件 —— 仅 3 个 Python 文件 · 零第三方依赖 · 跨平台（macOS / Windows）· 内置 \$8/\$3.20 防超支硬上限。**
 
@@ -23,11 +23,11 @@ codex plugin add jovii-ai-core@jovii-local
 ### 2. 打开本机可视化设置中心并填入你的 Gemini API Key
 - **macOS**：
   ```bash
-  python3 ~/.codex/plugins/cache/jovii-local/jovii-ai-core/4.1.3/jovii.py ui
+  python3 ~/.codex/plugins/cache/jovii-local/jovii-ai-core/4.1.4/jovii.py ui
   ```
 - **Windows (PowerShell)**：
   ```powershell
-  python "$env:USERPROFILE\.codex\plugins\cache\jovii-local\jovii-ai-core\4.1.3\jovii.py" ui
+  python "$env:USERPROFILE\.codex\plugins\cache\jovii-local\jovii-ai-core\4.1.4\jovii.py" ui
   ```
 在打开的本地网页中：
 1. 选择计费模式（赠额优先 / 免费层 / 暂停）与单机或双电脑模式；
